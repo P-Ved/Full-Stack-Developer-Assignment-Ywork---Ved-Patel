@@ -7,7 +7,7 @@ import ChatWindow from '../components/ChatWindow';
 const contacts = [
   {
     id: 1,
-    name: 'Dhruv',
+    name: 'Dhruvi',
     avatar: '👩‍💼',
     lastMessage: '',
     time: '',
@@ -23,7 +23,7 @@ const contacts = [
   },
   {
     id: 3,
-    name: 'Om',
+    name: 'Pal',
     avatar: '👩‍🎨',
     lastMessage: '',
     time: '',
@@ -39,7 +39,7 @@ const contacts = [
   },
   {
     id: 5,
-    name: 'Lax',
+    name: 'Prina',
     avatar: '👩‍🏫',
     lastMessage: '',
     time: '',
