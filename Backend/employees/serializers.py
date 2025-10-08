@@ -16,8 +16,8 @@ class EmployeeSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Employee
-        # Use "departmentId" for input, "id", "name", "baseSalary" for other fields
-        fields = ["id", "name", "baseSalary", "departmentId"]
+        # Expose only id, name, and departmentId; hide baseSalary from this serializer's output
+        fields = ["id", "name", "departmentId"]
 
 
 class LeaveApplicationSerializer(serializers.ModelSerializer):
