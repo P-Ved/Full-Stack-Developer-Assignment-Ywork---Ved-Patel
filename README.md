@@ -4,22 +4,15 @@
 ## Overview
 This repository contains a full‑stack application with a Django REST API backend and a Next.js frontend. It demonstrates employee/department management with CRUD, salary calculations, and related features.
 
-## Tech Stack
-- **Backend**: Django, Django REST Framework, SQLite (dev)
-- **Frontend**: Next.js (React), CSS Modules
+# Full-Stack-Developer-Assignment-Ywork---Ved-Patel
 
-## Prerequisites
-- **Python** 3.11+ (recommended)
-- **Node.js** 18+ and **npm**
-- Git
-- Windows PowerShell or any terminal
-
-## Folder Structure
+## Project Structure
 ```
 F:\Full stack\company
 ├─ Backend\
 │  ├─ EmployeeManagementSystem\
 │  ├─ employees\
+│  ├─ screenshots\               # Postman API check screenshots
 │  ├─ db.sqlite3
 │  ├─ manage.py
 │  └─ requirements.txt
@@ -32,60 +25,13 @@ F:\Full stack\company
 └─ README.md (this file)
 ```
 
-### Backend (.env, optional if using defaults)
-- `SECRET_KEY`=replace-with-a-strong-secret
-- `DEBUG`=True
-- `ALLOWED_HOSTS`=localhost,127.0.0.1
-
-SQLite is used for local development via default Django settings.
-
-### Frontend (.env.local)
-- `NEXT_PUBLIC_API_BASE_URL`=http://localhost:8000
-
-The frontend will call the Django API using `NEXT_PUBLIC_API_BASE_URL`.
-
-## Setup & Run
-
-### Backend (Django)
-```powershell
-cd "F:\Full stack\company\Backend"
-
-# Create & activate virtual environment
-python -m venv .venv
-.\.venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Apply migrations and run
-python manage.py migrate
-python manage.py runserver 0.0.0.0:8000
+## Servers and URLs
+- Backend (Django Dev Server): `http://localhost:8000`
+  - Start command (from `Backend`): `python manage.py runserver 0.0.0.0:8000`
+- Frontend (Next.js Dev Server): `http://localhost:3000`
+  - Start command (from `Frontend`): `npm run dev`
 
 
-### Frontend (Next.js)
-```powershell
-cd "F:\Full stack\company\Frontend"
-
-# Install dependencies
-npm install
-
-
-
-# Start dev server
-npm run dev
-```
-The app should be available at `http://localhost:3000/`.
-
-## Common Commands
-- Start Backend: `python manage.py runserver`
-- Create Superuser: `python manage.py createsuperuser`
-- Install Backend deps: `pip install -r requirements.txt`
-- Start Frontend: `npm run dev`
-
-## Notes
-- Consider adding a root `.gitignore` with entries like `Backend/db.sqlite3`, `**/__pycache__/`, `Frontend/node_modules/`, and `.env*` files.
-- When deploying, switch from SQLite to a managed database and set secure Django settings (turn `DEBUG` off, set strong `SECRET_KEY`, restrict `ALLOWED_HOSTS`).
-
-## License
-This project is for assignment/demo purposes.
+## Backend API Screenshots
+- Postman verification screenshots are located in: `Backend/screenshots/`
 
